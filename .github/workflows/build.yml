@@ -1,3 +1,5 @@
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
 name: Build IstraGreen APK
 on:
   workflow_dispatch:
